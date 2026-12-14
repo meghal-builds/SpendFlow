@@ -8,6 +8,7 @@ import {
   SafeAreaView, 
   ScrollView,
   KeyboardAvoidingView,
+  Platform,
   Modal
 } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
